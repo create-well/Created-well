@@ -149,8 +149,8 @@
   ],
   "templates": [
     {
-      "component": null,
-      "component_note": "Checked against the tree at HEAD 7c9bda3d: no repo component yet. No ContentCard or EventCard exists anywhere in src/ or api/ (re-confirmed in the 2026-11-02 rebind pass: grep, zero matches). The public-content data leg exists (src/lib/publicContent.ts, src/lib/usePublicContent.ts, api/public-content.ts) and the Release* components (ReleaseStateBlock, ReleaseStatusStrip, ReleaseVerificationPanel) render the release-verification JOIN view, not a public card. Internal views CommunityEventsView / WorkshopsView are dashboard surfaces, not this template.",
+      "component": "src/app/components/PublicContentCard.tsx",
+      "component_note": "Landed in PR #127 (merge 9bca1e76, 2026-11-26): src/app/components/PublicContentCard.tsx renders the public content payload, with src/lib/publicContentCard.ts beside the data leg (api/public-content.ts, src/lib/publicContent.ts, src/lib/usePublicContent.ts). The component is UNMOUNTED by design: it binds Layer 1 token names from src/styles/tokens.css, which is imported nowhere at main; mounting waits on the tokens.css wiring step and Monny's D1 palette ruling. Status stays provisional under the D1 gate.",
       "repo_binding": {
         "kind": "cms-data-route",
         "paths": [
@@ -158,7 +158,7 @@
           "src/lib/publicContent.ts",
           "src/lib/usePublicContent.ts"
         ],
-        "note": "Rebind pass 2026-11-02: this release/content template binds to the CMS route leg — api/public-content.ts serves the public content payload this card renders; the lib files are its client read path. The binding is a data leg only: no rendering component exists, so component stays null and status stays provisional under the D1 gate (binding does not promote)."
+        "note": "Rebind pass 2026-11-02: this release/content template binds to the CMS route leg — api/public-content.ts serves the public content payload this card renders; the lib files are its client read path. Updated 2026-11-29: the rendering component now exists (src/app/components/PublicContentCard.tsx, PR #127) but is unmounted pending the tokens.css wiring and the D1 ruling, so status stays provisional under the D1 gate (binding does not promote)."
       },
       "id": "gatherings-card",
       "kit_source": {
@@ -211,8 +211,8 @@
       }
     },
     {
-      "component": null,
-      "component_note": "Checked against the tree: no repo component yet (same check as gatherings-card; no detail/route component renders public gatherings, and no public gatherings route exists in src/app/routes.ts — its nine routes are the internal dashboard pages).",
+      "component": "src/app/components/PublicGatheringDetail.tsx",
+      "component_note": "Landed in PR #128 (merge 30ea45e4, 2026-11-26): src/app/components/PublicGatheringDetail.tsx, with src/lib/publicGatheringDetail.ts. UNMOUNTED by design, same as gatherings-card: Layer 1 token binding, tokens.css imported nowhere at main, mounting waits on the wiring step and Monny's D1 palette ruling. No public gatherings route exists in src/app/routes.ts; its routes are the internal dashboard pages. Status stays provisional under the D1 gate.",
       "repo_binding": {
         "kind": "cms-data-route",
         "paths": [
@@ -240,7 +240,7 @@
         "nodeId": "2-143",
         "url": "https://www.figma.com/design/3Wn9bW6sTeJzV24cmCfUyK/CR8W-CMS-Template-Kit?node-id=2-143",
         "template": null,
-        "code_target": "a public gatherings detail component (intended, BUILDER-B2) — no public repo component exists; the internal GatheringDetailPage at /gatherings/:id is a dashboard surface and the build starting point",
+        "code_target": "src/app/components/PublicGatheringDetail.tsx (landed PR #128, BUILDER-B2) — unmounted by design pending the tokens.css wiring and the D1 ruling; the internal GatheringDetailPage at /gatherings/:id remains a dashboard surface",
         "library": "published 2026-11-26 (CR8W CMS Template Kit published to the monnyteam team library, 10 components, on Monny's approval; file homed in monnyteam / monnyger / cr8w)",
         "mapping": "none — Code Connect is held for new patterns until a real repo component exists (kit packet rule; EventCard precedent)",
         "note": "Built 2026-11-25 (kit build pass, File B page \"Gatherings Detail\"). Single component: Cover story slot placeholder, DATE / TIME / LOCATION block, email capture row, save-my-spot CTA (height bound to touch/cta-height), RSVP-by line; Title / Date / Time / Location / RSVP by line as text properties. CORRECTED 2026-11-25 at origin/main 9bb6b64: the component_note above predates the current tree — an internal GatheringDetailPage DOES exist (src/app/pages/, route gatherings/:id, plus gatherings/:id/day-of); what does not exist is the PUBLIC detail route and component, so component stays null and status stays provisional."
@@ -306,8 +306,8 @@
       }
     },
     {
-      "component": null,
-      "component_note": "Checked against the tree: zero matches for the family in src/ (grep UNREACHABLE / VERIFYING returns nothing). The dashboard carries a different, settled vocabulary on adjacent surfaces (SyncStatusBar + src/lib/freshnessLabel.ts + src/lib/canonicalSourceStatus.ts: Fresh / Aging / Stale, per-source status). The kit family has no repo component yet; the two vocabularies are not merged here — which one a given surface speaks is a design call outside this seed.",
+      "component": "src/app/components/ConnectionStateChip.tsx",
+      "component_note": "Landed in PR #129 (merge 2c514cd2, 2026-11-26): src/app/components/ConnectionStateChip.tsx, with src/lib/connectionStateChip.ts. UNMOUNTED by design: Layer 1 token binding, tokens.css imported nowhere at main, mounting waits on the wiring step and Monny's D1 palette ruling. The dashboard carries a different, settled vocabulary on adjacent surfaces (SyncStatusBar + src/lib/freshnessLabel.ts + src/lib/canonicalSourceStatus.ts: Fresh / Aging / Stale, per-source status). The chip carries the kit family; the two vocabularies are not merged here — which one a given surface speaks is a design call outside this seed.",
       "id": "connection-state-wording",
       "kit_source": {
         "canvas": "OS Frontend Spec",
@@ -323,10 +323,10 @@
         "nodeId": "3-181",
         "url": "https://www.figma.com/design/3Wn9bW6sTeJzV24cmCfUyK/CR8W-CMS-Template-Kit?node-id=3-181",
         "template": null,
-        "code_target": "none — the kit family has no repo counterpart (zero matches in src/ at origin/main 9bb6b64, verified 2026-11-25)",
+        "code_target": "src/app/components/ConnectionStateChip.tsx (landed PR #129) — unmounted by design pending the tokens.css wiring and the D1 ruling",
         "library": "published 2026-11-26 (CR8W CMS Template Kit published to the monnyteam team library, 10 components, on Monny's approval; file homed in monnyteam / monnyger / cr8w)",
         "mapping": "none — Code Connect is held for new patterns until a real repo component exists (kit packet rule; EventCard precedent)",
-        "note": "Built 2026-11-25 (kit build pass, File B page \"Connection States\"). Component set with the five kit states: NOT CONNECTED / VERIFYING / LIVE / UNREACHABLE / WRITES DISABLED. A second, separate set on the same page (Freshness chip, 3-188: Fresh / Aging / Stale) mirrors the dashboard family from SyncStatusBar + freshnessLabel.ts for side-by-side review; the two families are kept as separate sets and are not merged. Status stays capture-only: the Figma counterpart now exists, but the entry status tracks the repo leg, which is still absent."
+        "note": "Built 2026-11-25 (kit build pass, File B page \"Connection States\"). Component set with the five kit states: NOT CONNECTED / VERIFYING / LIVE / UNREACHABLE / WRITES DISABLED. A second, separate set on the same page (Freshness chip, 3-188: Fresh / Aging / Stale) mirrors the dashboard family from SyncStatusBar + freshnessLabel.ts for side-by-side review; the two families are kept as separate sets and are not merged. Status stays capture-only: the repo component now exists (PR #129) but is unmounted and unbound, so the entry does not promote."
       }
     },
     {

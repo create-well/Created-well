@@ -128,19 +128,6 @@ export function ThemeSelector() {
 
       {/* Preview strip */}
       <PreviewStrip theme={activeTheme} />
-
-      {/* Coming soon teaser */}
-      <div style={{
-        textAlign: 'center',
-        marginTop: 8,
-        fontFamily: "var(--font-label)",
-        fontSize: '0.68rem',
-        fontStyle: 'italic',
-        color: 'var(--cr8w-text, #2D2438)',
-        opacity: 0.4,
-      }}>
-        coming soon: build your own IndividiWell palette
-      </div>
     </div>
   );
 }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { assigneeDescription } from '../src/lib/assigneeLabel.ts';
 
 test('a known role names the person and their role line', () => {
-  assert.equal(assigneeDescription('monny', 'Monny', 'The Visionary'), 'Monny — The Visionary');
+  assert.equal(assigneeDescription('monny', 'Monny', 'The Visionary'), 'Monny · The Visionary');
   assert.equal(assigneeDescription('monny', 'Monny'), 'Monny');
 });
 

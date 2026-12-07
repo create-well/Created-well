@@ -135,6 +135,6 @@ test('surface: the day-of header carries the end in the FLOWS-only case', () => 
 
 test('surface: the Flow Keeper line renders the projected name, never the raw host id', () => {
   const dayOf = readFileSync(new URL('../src/app/pages/GatheringDayOfPage.tsx', import.meta.url), 'utf8');
-  assert.match(dayOf, /Flow Keeper — \{flow\.keeperName \|\| hostPerson\?\.name \|\| 'Unfilled'\}/);
+  assert.match(dayOf, /Flow Keeper: \{flow\.keeperName \|\| hostPerson\?\.name \|\| 'Unfilled'\}/);
   assert.doesNotMatch(dayOf, /: flow\.host \|\| 'Unfilled'/);
 });

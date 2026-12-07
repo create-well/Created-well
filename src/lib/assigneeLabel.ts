@@ -13,7 +13,7 @@ export function assigneeDescription(
   roleName?: string,
   roleSub?: string,
 ): string {
-  if (roleName) return roleSub ? `${roleName} — ${roleSub}` : roleName;
+  if (roleName) return roleSub ? `${roleName} · ${roleSub}` : roleName;
   if (!person || !person.trim()) return 'Unassigned';
   return 'Assignee not listed';
 }

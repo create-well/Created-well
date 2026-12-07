@@ -16,7 +16,7 @@ const src = readFileSync(join(root, 'src/app/components/NotesFromTheWell.tsx'), 
 
 test('a drawn seed is tagged as a seed note', () => {
   assert.ok(src.includes('currentNote.id < 0'));
-  assert.ok(src.includes('seed note — starter words from the well, not a community drop'));
+  assert.ok(src.includes('seed note, starter words from the well, not a community drop'));
 });
 
 test('the seed stream itself is unchanged', () => {

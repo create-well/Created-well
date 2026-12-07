@@ -15,7 +15,7 @@ const ANCHORS = [
     bg: '#D8EDF8',
     border: '#A9D6F8',
     text: '#2E5A80',
-    desc: 'Full team pause. Archive the year, clear the slate. Intentions for the next cycle are set in stillness — not hustle.',
+    desc: 'Full team pause. Archive the year, clear the slate. Intentions for the next cycle are set in stillness, not hustle.',
     notes: [
       'Decomprocess the year as a team',
       'Archive completed Geyser notes',
@@ -29,7 +29,7 @@ const ANCHORS = [
     bg: '#DCF0D4',
     border: '#B8D4A8',
     text: '#2E5A2E',
-    desc: 'Geyser season opens. The Spring Equinox marks the start of the primary event window — schedule the first Geyser of the year here.',
+    desc: 'Geyser season opens. The Spring Equinox marks the start of the primary event window: schedule the first Geyser of the year here.',
     notes: [
       'Open Studio series begins',
       'Geyser event territory starts',
@@ -43,7 +43,7 @@ const REVENUE_ROWS = [
   {
     label: 'Event Revenue Split',
     value: '50 / 50',
-    desc: 'CR8W house vs. team pot — after venue costs clear',
+    desc: 'CR8W house vs. team pot, after venue costs clear',
   },
   {
     label: 'Team Pot',
@@ -98,13 +98,13 @@ function ContinuityNote() {
           margin: '0 0 10px',
         }}
       >
-        Many faces, not one. CR8W is built on distributed ownership — no single absence stalls the flow.
+        Many faces, not one. CR8W is built on distributed ownership, no single absence stalls the flow.
       </p>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
         {[
-          { label: '☀️ Sunshine away', note: 'Content queue, advance builds, and sponsor threads continue — scheduled work runs itself.' },
+          { label: '☀️ Sunshine away', note: 'Content queue, advance builds, and sponsor threads continue. Scheduled work runs itself.' },
           { label: '✨ Bingle away',    note: 'Space-holding flexes to co-leads. Workshops proceed with the prepared brief.' },
-          { label: '🌊 Monica away',   note: 'Monica is an open invitation — outreach and systems are never assumed. Nothing waits on one person.' },
+          { label: '🌊 Monica away',   note: 'Monica is an open invitation: outreach and systems are never assumed. Nothing waits on one person.' },
           { label: '🎪 Event Support', note: 'Day-of roles are transferable. Briefing doc in The Well covers setup and cleanup.' },
         ].map(row => (
           <div key={row.label} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
@@ -196,7 +196,7 @@ export function HowWeFlowReference() {
                 lineHeight: 1.2,
               }}
             >
-              How We Flow — Reference
+              How We Flow: Reference
             </div>
             <div
               style={{
@@ -342,7 +342,7 @@ export function HowWeFlowReference() {
                   fontStyle: 'italic',
                 }}
               >
-                These are energetic anchors, not hard deadlines. The rhythm bends to real life — what matters is returning to them each cycle.
+                These are energetic anchors, not hard deadlines. The rhythm bends to real life: what matters is returning to them each cycle.
               </p>
             </div>
           )}
@@ -497,7 +497,7 @@ export function HowWeFlowReference() {
                   lineHeight: 1.55,
                 }}
               >
-                💸 All team pay is processed within <strong>7 days</strong> of funds clearing. No chasing — the system pays when it receives.
+                💸 All team pay is processed within <strong>7 days</strong> of funds clearing. No chasing, the system pays when it receives.
               </div>
             </div>
           )}

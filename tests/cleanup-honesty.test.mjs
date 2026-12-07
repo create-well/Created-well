@@ -39,7 +39,7 @@ test('failed reads name the fallback state, never a calm empty', () => {
   // Decisions: an empty queue under a read failure is not "clear".
   assert.ok(decisions.includes("kvSliceError(data.sourceErrors, 'kv:cr8w_decisions')"));
   assert.ok(decisions.includes('The decision queue could not be read'));
-  assert.ok(decisions.includes('this is not an empty queue'));
+  assert.ok(decisions.includes('This is not an empty queue'));
   // Drawer: a failed messages read is not "no messages yet".
   assert.ok(drawer.includes('messagesError'));
   assert.ok(drawer.includes('Messages could not be read'));

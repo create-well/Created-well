@@ -530,7 +530,7 @@ export function DashboardProvider({ children, onSignOut }: DashboardProviderProp
         setWorkshops(prev => [...prev, created]);
         for (const catKey of ['wellshop', 'expresshop', 'playshop']) {
           if (localStorage.getItem(`wellshop_notify_${catKey}`) === '1' && workshopMatchesCategory(created, catKey)) {
-            sendSystemMessage(`🔔 a new ${catKey} just got scheduled: "${created.title}" — you asked to be notified!`);
+            sendSystemMessage(`🔔 a new ${catKey} just got scheduled: "${created.title}", you asked to be notified!`);
             break;
           }
         }
@@ -648,7 +648,7 @@ export function DashboardProvider({ children, onSignOut }: DashboardProviderProp
       try {
         const created = await api.createWellNote({ content });
         setWellNotes(prev => [...prev, created]);
-        sendSystemMessage('💧 someone dropped a note in the well — pull from the spring to find it');
+        sendSystemMessage('💧 someone dropped a note in the well, pull from the spring to find it');
       } catch (e) { saveFailed(e, 'Add well note error:'); }
     },
     // Well-note delete (register 1424): the D-1 honesty contract,

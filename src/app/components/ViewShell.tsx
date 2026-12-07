@@ -19,7 +19,7 @@ export function ViewShell({
   state,
   children,
   emptyTitle = 'Nothing here yet',
-  emptyBody = 'This space is clear — that\'s a valid starting point.',
+  emptyBody = 'This space is clear, that\'s a valid starting point.',
   restrictedTitle = 'Access restricted',
   restrictedBody = 'You need permission to view this content.',
   failedTitle = 'Could not load',

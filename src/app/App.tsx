@@ -37,7 +37,7 @@ import { GCAL_CLIENT_ID, GCAL_REDIRECT_URI } from "./components/data";
 const SUPABASE_ANON_KEY: string = (() => {
   const v = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
   if (!v) {
-    throw new Error('VITE_SUPABASE_ANON_KEY is not set — the GCal token exchange cannot authenticate without it.');
+    throw new Error('VITE_SUPABASE_ANON_KEY is not set: the GCal token exchange cannot authenticate without it.');
   }
   return v;
 })();
@@ -62,7 +62,7 @@ const DEV_BYPASS_PROFILE = (() => {
     );
     if (!codeVerifier) {
       console.error(
-        "[GCal OAuth] No PKCE code_verifier in localStorage — ignoring ?code param",
+        "[GCal OAuth] No PKCE code_verifier in localStorage, ignoring ?code param",
       );
       return;
     }

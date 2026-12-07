@@ -52,7 +52,7 @@ function humanizeError(raw: string | null): string {
   if (raw.includes('redirect_uri_mismatch')) {
     return 'There was a configuration mismatch. Contact the team to sort it out.';
   }
-  return 'Connection to Google Calendar failed. Try again — it\'s probably temporary.';
+  return 'Connection to Google Calendar failed. Try again, it\'s probably temporary.';
 }
 
 function resolveApiBase(): string {

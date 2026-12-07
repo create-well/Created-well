@@ -109,7 +109,7 @@ function PersonDetail({ person }: { person: Station }) {
             {gatherings.map((g) => (
               <li key={g.id}>
                 <Link to={`/gatherings/${g.id}`} style={linkText}>
-                  {g.title || g.theme || 'Untitled Flow'} — {g.date ? formatDate(g.date) : 'Date not set yet.'}
+                  {g.title || g.theme || 'Untitled Flow'} · {g.date ? formatDate(g.date) : 'Date not set yet.'}
                 </Link>
               </li>
             ))}
@@ -175,7 +175,7 @@ export function PersonDetailPage() {
 
       {data.syncStatus === 'stale' && resolution.state === 'found' && (
         <p className="home-stale-marker" style={{ marginBottom: 12 }}>
-          Last-good read — not a live read.
+          Last-good read, not a live read.
         </p>
       )}
 

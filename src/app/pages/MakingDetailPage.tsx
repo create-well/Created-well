@@ -98,7 +98,7 @@ function PostDetail({ post }: { post: ForumPost }) {
       <DetailSection title="Where it stands">
         <Field label="Current Gate">
           {post.currentGate ?? 'No gate filed'}
-          {holder ? ` — held by ${holder}` : ''}
+          {holder ? ` · held by ${holder}` : ''}
         </Field>
         {post.currentGate === 'Promo' && (
           <Field label="Promo rule">
@@ -132,7 +132,7 @@ function PostDetail({ post }: { post: ForumPost }) {
       <DetailSection title="Release gate">
         {verdict.legs.map((leg) => (
           <Field key={leg.key} label={leg.label}>
-            {leg.actual} — {leg.met ? 'met' : 'not met'}
+            {leg.actual} · {leg.met ? 'met' : 'not met'}
           </Field>
         ))}
         <div style={{ ...bodyText, marginTop: 8, fontWeight: 700 }}>
@@ -146,7 +146,7 @@ function PostDetail({ post }: { post: ForumPost }) {
           </div>
         )}
         <div style={{ ...bodyText, marginTop: 10 }}>
-          Readiness: {post.readyToRelease ? 'Ready to release' : 'Not ready to release'} —{' '}
+          Readiness: {post.readyToRelease ? 'Ready to release' : 'Not ready to release'}:{' '}
           {readiness.map((l) => `${l.label}: ${l.met ? 'yes' : 'no'}`).join(' · ')}
         </div>
         <div style={{ ...bodyText, color: 'var(--text-muted, #8A7060)' }}>

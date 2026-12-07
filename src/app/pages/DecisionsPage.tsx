@@ -278,7 +278,7 @@ function AddDecisionForm({
       <textarea
         value={context}
         onChange={e => setContext(e.target.value)}
-        placeholder="Context (optional) — what makes this tricky?"
+        placeholder="Context (optional): what makes this tricky?"
         rows={2}
         style={{
           fontFamily: 'var(--font-body)', fontSize: '0.78rem',
@@ -484,7 +484,7 @@ export function DecisionsPage() {
               <strong style={{ display: 'block', color: 'var(--cr8w-text)', marginBottom: 4 }}>
                 The decision queue could not be read
               </strong>
-              The decision store failed on its last read — this is not an empty queue.
+              The decision store failed on its last read. This is not an empty queue.
             </div>
           ) : (
           <div style={{
@@ -499,7 +499,7 @@ export function DecisionsPage() {
             <strong style={{ display: 'block', color: 'var(--cr8w-text)', marginBottom: 4 }}>
               Nothing needs deciding right now
             </strong>
-            A clear queue is a sign of good hygiene — not avoidance.
+            A clear queue is a sign of good hygiene, not avoidance.
           </div>
           )
         ) : (

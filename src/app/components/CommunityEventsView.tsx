@@ -423,7 +423,7 @@ function DepantyTab({ flows, tasks, syncStatus }: {
         </div>
         {syncStatus === 'stale' && (
           <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.72rem', color: 'var(--text-muted, #8A7060)' }}>
-            Last-good read — not a live read.
+            Last-good read, not a live read.
           </div>
         )}
       </div>
@@ -468,7 +468,7 @@ function DepantyTab({ flows, tasks, syncStatus }: {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
             {exit.failing.map((label) => (
               <span key={label} style={{ fontFamily: 'var(--font-label)', fontSize: '0.72rem', color: 'var(--status-blocked, #B3543F)' }}>
-                — {label}
+                · {label}
               </span>
             ))}
           </div>

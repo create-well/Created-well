@@ -371,10 +371,10 @@ test('surface: the day-of route and page carry the specced sections and states',
     assert.match(dayOf, new RegExp(section.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
   // §5's flag wording and A4's two distinct door states.
-  assert.match(dayOf, /FLOWS says \{formatTime\(times\.flowsStart\)\} — unconfirmed/);
-  assert.match(dayOf, /No event row linked — door list unavailable/);
+  assert.match(dayOf, /FLOWS says \{formatTime\(times\.flowsStart\)\}, unconfirmed/);
+  assert.match(dayOf, /No event row linked, door list unavailable/);
   assert.match(dayOf, /Event row linked, no guests filed yet/);
-  assert.match(dayOf, /Not today — this gathering is on/);
+  assert.match(dayOf, /Not today, this gathering is on/);
   // Checked state updates only from the server's returned set.
   assert.match(dayOf, /setAttended\(next\)/);
 });

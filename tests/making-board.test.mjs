@@ -73,7 +73,7 @@ test('pieces group by status with named dispositions', () => {
   const byLabel = Object.fromEntries(board.pieceGroups.map((g) => [g.label, g.posts.map((p) => p.content)]));
   assert.deepEqual(byLabel['Draft'], ['[ ] draft piece']);
   assert.deepEqual(byLabel['Released'], ['[ ] out piece']);
-  assert.deepEqual(byLabel['Inbox — untriaged'], ['[ ] inbox piece']);
+  assert.deepEqual(byLabel['Inbox · untriaged'], ['[ ] inbox piece']);
   assert.deepEqual(byLabel['No status filed'], ['[ ] bare piece']);
 });
 
@@ -134,7 +134,7 @@ test('readiness legs read the four formula legs independently', () => {
 });
 
 test('gate holders come from the ops flow; taste is by invitation', () => {
-  assert.equal(gateHolder('Taste'), 'Bingle — by invitation');
+  assert.equal(gateHolder('Taste'), 'Bingle, by invitation');
   assert.equal(gateHolder('Rough cut'), 'Omar');
   assert.equal(gateHolder('Promo'), 'Named per run');
   assert.equal(gateHolder(null), null);

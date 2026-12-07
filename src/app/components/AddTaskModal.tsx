@@ -318,7 +318,7 @@ export function AddTaskModal({ currentPerson, onAdd, onReconcile, onClose }: Add
               )}
               {pendingNotice && submitting && (
                 <p className="move-form-notice" role="status">
-                  Saving — one moment.
+                  Saving, one moment.
                 </p>
               )}
               <span className="visually-hidden" role="status">

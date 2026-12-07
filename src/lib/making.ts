@@ -36,14 +36,14 @@ export const GATE_HOLDERS: Record<string, string> = {
   Record: 'Sunshine + Omar',
   'Rough cut': 'Omar',
   'Hero cut': 'Sunshine',
-  Taste: 'Bingle — by invitation',
+  Taste: 'Bingle, by invitation',
   Release: 'Monny',
   Clips: 'Pia',
   Promo: 'Named per run',
 };
 
 export const NO_GATE_LABEL = 'No gate filed';
-export const INBOX_LABEL = 'Inbox — untriaged';
+export const INBOX_LABEL = 'Inbox · untriaged';
 export const NO_STATUS_LABEL = 'No status filed';
 export const RELEASED_LABEL = 'Released';
 

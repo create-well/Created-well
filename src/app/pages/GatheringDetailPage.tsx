@@ -223,7 +223,7 @@ export function GatheringDetailPage() {
 
       {data.syncStatus === 'stale' && resolution.state === 'found' && (
         <p className="home-stale-marker" style={{ marginBottom: 12 }}>
-          Last-good read — not a live read.
+          Last-good read, not a live read.
         </p>
       )}
 

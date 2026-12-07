@@ -147,7 +147,7 @@ export function NotesFromTheWell({ wellNotes, onAddNote, onLandNote, onDeleteNot
               background: 'rgba(139,181,196,0.08)',
               borderRadius: 8, padding: '4px 10px',
             }}>
-              🫧 quiet mode active — notes are always anonymous
+              🫧 quiet mode active, notes are always anonymous
             </div>
           )}
           {visibilityDial === 2 && (
@@ -158,7 +158,7 @@ export function NotesFromTheWell({ wellNotes, onAddNote, onLandNote, onDeleteNot
               background: 'rgba(123,168,157,0.06)',
               borderRadius: 8, padding: '4px 10px',
             }}>
-              🔥 open mode — your words carry warmth
+              🔥 open mode, your words carry warmth
             </div>
           )}
           <textarea
@@ -239,7 +239,7 @@ export function NotesFromTheWell({ wellNotes, onAddNote, onLandNote, onDeleteNot
           </div>
           {currentNote && currentNote.id < 0 && (
             <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.62rem', fontWeight: 600, color: 'var(--text-muted)', letterSpacing: '0.02em' }}>
-              \uD83C\uDF31 seed note — starter words from the well, not a community drop
+              \uD83C\uDF31 seed note, starter words from the well, not a community drop
             </div>
           )}
           <div style={{

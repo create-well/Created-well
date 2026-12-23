@@ -178,7 +178,7 @@ export function MoneyPage() {
                 fontFamily: 'var(--font-body)', fontSize: '0.72rem',
                 color: 'var(--text-muted, #6B5F7A)', marginTop: 4,
               }}>
-                {totals.undirected} record{totals.undirected === 1 ? '' : 's'} without a direction yet — not counted in this net.
+                {totals.undirected} record{totals.undirected === 1 ? '' : 's'} without a direction yet, not counted in this net.
               </div>
             )}
           </div>

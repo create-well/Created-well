@@ -66,7 +66,7 @@ function DoorCheckIn({ flow }: { flow: CoFlowDate }) {
   // A4's three door states, kept distinct: no event row linked,
   // event row linked with no guests filed yet, and the list.
   if (flow.eventGuests === undefined) {
-    return <div style={bodyText}>No event row linked — door list unavailable</div>;
+    return <div style={bodyText}>No event row linked, door list unavailable</div>;
   }
   if (flow.eventGuests.length === 0) {
     return <div style={bodyText}>Event row linked, no guests filed yet</div>;
@@ -80,7 +80,7 @@ function DoorCheckIn({ flow }: { flow: CoFlowDate }) {
       const next = await checkInGuest(flow.notionPageId, personId);
       setAttended(next);
     } catch {
-      setError('Check-in did not reach Notion — try again.');
+      setError('Check-in did not reach Notion. Try again.');
     } finally {
       setPendingId(null);
     }
@@ -147,12 +147,12 @@ function DayOf({ flow }: { flow: CoFlowDate }) {
         </div>
         {times.conflict && times.flowsStart && (
           <div style={{ ...labelText, marginTop: 6, color: 'var(--status-blocked, #B3543F)' }}>
-            FLOWS says {formatTime(times.flowsStart)} — unconfirmed
+            FLOWS says {formatTime(times.flowsStart)}, unconfirmed
           </div>
         )}
         {!isToday && flowDay && (
           <div style={{ ...labelText, marginTop: 6 }}>
-            Not today — this gathering is on {formatDate(flow.date)}.
+            Not today, this gathering is on {formatDate(flow.date)}.
           </div>
         )}
       </div>
@@ -182,20 +182,20 @@ function DayOf({ flow }: { flow: CoFlowDate }) {
       <DaySection title="Role holders">
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
           <div style={bodyText}>
-            Flow Keeper — {flow.keeperName || hostPerson?.name || 'Unfilled'}
+            Flow Keeper: {flow.keeperName || hostPerson?.name || 'Unfilled'}
           </div>
-          <div style={bodyText}>Craft Lead — {flow.craftLead || 'Unfilled'}</div>
-          <div style={bodyText}>Door — Unfilled</div>
-          <div style={bodyText}>Capture — Unfilled</div>
-          <div style={bodyText}>Money — Unfilled</div>
-          <div style={bodyText}>Close — Unfilled</div>
+          <div style={bodyText}>Craft Lead: {flow.craftLead || 'Unfilled'}</div>
+          <div style={bodyText}>Door: Unfilled</div>
+          <div style={bodyText}>Capture: Unfilled</div>
+          <div style={bodyText}>Money: Unfilled</div>
+          <div style={bodyText}>Close: Unfilled</div>
         </div>
       </DaySection>
 
       {/* Gear and valve check */}
       <DaySection title="Gear and valve check">
         <div style={bodyText}>
-          Omar's gear and valve check — {gear.state}
+          Omar's gear and valve check: {gear.state}
         </div>
       </DaySection>
 
@@ -236,7 +236,7 @@ export function GatheringDayOfPage() {
 
       {data.syncStatus === 'stale' && resolution.state === 'found' && (
         <p className="home-stale-marker" style={{ marginBottom: 12 }}>
-          Last-good read — not a live read.
+          Last-good read, not a live read.
         </p>
       )}
 

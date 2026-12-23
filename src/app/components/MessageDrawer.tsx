@@ -1253,7 +1253,7 @@ export function MessageDrawer({
             calm one — name the failure (packet CC honesty leg). */}
         {allMsgs.length === 0 && messagesError && (
           <div style={{ textAlign: 'center', color: '#D46B6B', fontSize: '0.78rem', padding: '24px 0', fontFamily: 'Montserrat, system-ui, sans-serif' }}>
-            Messages could not be read — the store failed on its last read. Nothing was lost on your device; the list is not empty.
+            Messages could not be read. The store failed on its last read. Nothing was lost on your device; the list is not empty.
           </div>
         )}
 
@@ -1341,7 +1341,7 @@ export function MessageDrawer({
               fontSize: '0.58rem', fontWeight: 600,
               color: '#8BB5C4', letterSpacing: '0.02em',
             }}>
-              {'\uD83E\uDEE7'} quiet mode — messages will post as "a co-creator"
+              {'\uD83E\uDEE7'} quiet mode, messages will post as "a co-creator"
             </div>
           );
           return null;

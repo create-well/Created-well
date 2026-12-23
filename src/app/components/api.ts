@@ -6,7 +6,7 @@ import { projectId } from '/utils/supabase/info';
 // 2026-11-05, register 1323.)
 const API_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined;
 if (!API_KEY) {
-  throw new Error('VITE_SUPABASE_PUBLISHABLE_KEY is not set — the dashboard cannot call its API without it.');
+  throw new Error('VITE_SUPABASE_PUBLISHABLE_KEY is not set: the dashboard cannot call its API without it.');
 }
 
 // Pick API base at runtime so the same build works everywhere:

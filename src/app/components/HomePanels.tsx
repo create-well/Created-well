@@ -121,7 +121,7 @@ export function HomePanels({
             <div className="home-next-date">{nextUpDateLabel(next)}</div>
             {isEmergenceDay(next, now) ? (
               <div className="home-geyser-marker">
-                <span aria-hidden="true">⛲</span> Today — geyser day. This one emerges today.
+                <span aria-hidden="true">⛲</span> Today: geyser day. This one emerges today.
               </div>
             ) : null}
           </>
@@ -152,7 +152,7 @@ export function HomePanels({
         ) : (
           <>
             {data.syncStatus === 'stale' ? (
-              <p className="home-stale-marker">Last-good list — not a live read.</p>
+              <p className="home-stale-marker">Last-good list, not a live read.</p>
             ) : null}
             <div className="home-metric-row">
               <span className="home-metric">{tasks.length}</span>

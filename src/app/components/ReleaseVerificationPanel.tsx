@@ -48,7 +48,7 @@ export function ReleaseVerificationPanel({ workingRows }: { workingRows: readonl
       </div>
       {state.items.length === 0 && (
         <div style={{ fontFamily: 'var(--font-body)', fontSize: '0.8rem', color: 'var(--text-muted)', fontStyle: 'italic', paddingBottom: 8 }}>
-          The current release is empty — nothing is public right now.
+          The current release is empty. Nothing is public right now.
         </div>
       )}
       {state.items.map((item) => {

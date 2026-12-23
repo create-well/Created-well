@@ -114,7 +114,7 @@ function RecoveryLockBanner({ hours }: { hours: number }) {
         <span className="font-['Blinker'] font-bold uppercase tracking-[0.08em]">
           Space in Recovery Lock
         </span>
-        {" — "}metrics unlock in {hours}h
+        {": "}metrics unlock in {hours}h
       </p>
     </div>
   );
@@ -240,7 +240,7 @@ export function FlowCommandCenter() {
             Weekly Production &amp; Flow Command Center
           </h1>
           <p className="max-w-2xl font-['Montserrat'] text-sm leading-6 text-muted-foreground">
-            A calm operational rhythm for the Podyaps crew — flowing &gt; forcing.
+            A calm operational rhythm for the Podyaps crew, flowing &gt; forcing.
           </p>
         </div>
         <SyncProvenanceChip lastSynced={data.lastSynced} syncStatus={data.syncStatus} />
@@ -298,7 +298,7 @@ export function FlowCommandCenter() {
                     </p>
                     <p className="font-['Montserrat'] text-xs leading-5 text-muted-foreground">
                       {anonymous
-                        ? "Anonymous: Monny sees the content only — no member identity shown anywhere in the stack."
+                        ? "Anonymous: Monny sees the content only, no member identity shown anywhere in the stack."
                         : "Your name is visible to the gathering hosts."}
                     </p>
                   </div>
@@ -329,7 +329,7 @@ export function FlowCommandCenter() {
                   {topic ? (
                     <>The topic is <span className="font-semibold">{topic}</span></>
                   ) : (
-                    'No flow is filed on the board yet — the topic lands when one is.'
+                    'No flow is filed on the board yet, the topic lands when one is.'
                   )}
                 </p>
               </div>
@@ -405,7 +405,7 @@ export function FlowCommandCenter() {
               <div className="grid gap-3 sm:grid-cols-3">
                 {[
                   { time: "00:00", label: "Arrive",        detail: "Room tone, settle in." },
-                  { time: "25:00", label: "Breath marker", detail: "DJI cutaway — dialogue keeps flowing, uninterrupted." },
+                  { time: "25:00", label: "Breath marker", detail: "DJI cutaway, dialogue keeps flowing, uninterrupted." },
                   { time: "50:00", label: "Benediction",   detail: "Close with what wants to travel." },
                 ].map(({ time, label, detail }, i) => (
                   <div
@@ -434,7 +434,7 @@ export function FlowCommandCenter() {
                   <div>
                     <p className="font-['Blinker'] text-sm font-semibold text-foreground">Decomprocessing</p>
                     <p className="mt-1 font-['Montserrat'] text-xs leading-5 text-muted-foreground">
-                      30 minutes, same day, Flow Keeper leads: "what flowed, what flooded" — feeds next Monday's pooling.
+                      30 minutes, same day, Flow Keeper leads: "what flowed, what flooded," feeds next Monday's pooling.
                     </p>
                   </div>
                 </div>
@@ -455,7 +455,7 @@ export function FlowCommandCenter() {
                     Episode roles
                   </CardTitle>
                   <CardDescription className="mt-1 font-['Montserrat'] text-xs">
-                    Rotating holds — not static job titles.
+                    Rotating holds, not static job titles.
                   </CardDescription>
                 </div>
                 <Badge className="shrink-0 font-['Blinker'] text-[11px] uppercase tracking-[0.1em]">
@@ -530,7 +530,7 @@ export function FlowCommandCenter() {
                   Omar's shortcut of the week
                 </p>
                 <p className="mt-1 font-['Montserrat'] text-xs leading-5 text-foreground">
-                  Clap once on every camera after rolling — the edit finds the sync point fast.
+                  Clap once on every camera after rolling, the edit finds the sync point fast.
                 </p>
               </div>
             </CardContent>

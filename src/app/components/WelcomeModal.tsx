@@ -33,7 +33,7 @@ const DASHBOARD_SECTIONS = [
   {
     emoji: '🏠',
     name: 'Hub',
-    desc: 'Your daily view — calendar, countdown, brain dump, and collective synergy.',
+    desc: 'Your daily view: calendar, countdown, brain dump, and collective synergy.',
   },
   {
     emoji: '💬',
@@ -130,7 +130,7 @@ const HOW_IT_WORKS = [
   },
   {
     icon: '🧠',
-    text: 'The Brain Dump is your quick-capture tool — drop thoughts anytime.',
+    text: 'The Brain Dump is your quick-capture tool, drop thoughts anytime.',
   },
   {
     icon: '🪷',
@@ -263,7 +263,7 @@ export function WelcomeModal({ activeUser, onDismiss }: WelcomeModalProps) {
                 marginTop: 6,
               }}
             >
-              This is your collective home base — where we plan, sync, and
+              This is your collective home base, where we plan, sync, and
               create together.
             </div>
           )}
@@ -407,7 +407,7 @@ function WelcomeStep({ name, color }: { name: string; color: string }) {
           lineHeight: 1.65,
         }}
       >
-        Hey {name} — we're so glad you're here. This quick walkthrough will
+        Hey {name}, we're so glad you're here. This quick walkthrough will
         show you around the CR8W Dashboard so you know where everything lives.
       </div>
       <div
@@ -617,7 +617,7 @@ function AddToIphoneStep() {
             lineHeight: 1.5,
           }}
         >
-          Use Safari specifically — this won't work from Chrome or other
+          Use Safari specifically: this won't work from Chrome or other
           browsers on iPhone.
         </span>
       </div>
@@ -683,7 +683,7 @@ function HowItWorksStep() {
           fontWeight: 500,
         }}
       >
-        You're all set — let's create well together.
+        You're all set, let's create well together.
       </div>
     </div>
   );

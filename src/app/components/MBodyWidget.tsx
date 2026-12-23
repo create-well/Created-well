@@ -41,10 +41,10 @@ const CATEGORIES = [
     bgTint: '#6A4A2810',
     borderTint: '#6A4A2820',
     prompts: [
-      "when's the last time you ate? not snacked — actually ate? go handle that.",
+      "when's the last time you ate? not snacked, actually ate? go handle that.",
       "drink water. right now. not later. your brain is 75% water and you're running it on fumes.",
       "next meal, put your phone down for the first 5 bites. taste your food like it's the first time.",
-      "if you're stress-eating, pause. ask yourself what you actually need. food might not be it — but it also might be. no judgment.",
+      "if you're stress-eating, pause. ask yourself what you actually need. food might not be it, but it also might be. no judgment.",
       "eat something green today. not because diet culture said so, but because your gut literally communicates with your brain and it's asking for nutrients.",
     ],
   },

@@ -133,7 +133,7 @@ function VoiceInput({
     const file = e.target.files?.[0];
     if (!file) return;
     if (file.size > 50 * 1024 * 1024) {
-      showToast('\u26A0\uFE0F file too large — max 50 MB', 'alert');
+      showToast('\u26A0\uFE0F file too large: max 50 MB', 'alert');
       return;
     }
     setFileName(file.name);
@@ -248,7 +248,7 @@ function VideoInput({
     const file = e.target.files?.[0];
     if (!file) return;
     if (file.size > 100 * 1024 * 1024) {
-      showToast('\u26A0\uFE0F file too large — max 100 MB', 'alert');
+      showToast('\u26A0\uFE0F file too large: max 100 MB', 'alert');
       return;
     }
     setFileName(file.name);

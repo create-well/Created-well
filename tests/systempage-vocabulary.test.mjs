@@ -26,7 +26,7 @@ test('the retired /moves architecture row is gone (spec D)', () => {
 });
 
 test('money line states the workbook-fed truth: read only, quick log retired', () => {
-  assert.match(page, /Create Well — Budget & P&L Bookkeeping workbook \(Transactions\) — cr8w_money KV feed; dashboard read only; quick log retired \(POST \/money returns 410, log money in the workbook\)/);
+  assert.match(page, /Create Well: Budget & P&L Bookkeeping workbook \(Transactions\), cr8w_money KV feed; dashboard read only; quick log retired \(POST \/money returns 410, log money in the workbook\)/);
   assert.doesNotMatch(page, /quick-log create/);
 });
 

@@ -25,7 +25,7 @@ const SUPABASE_URL = `https://${projectId}.supabase.co`;
 const SUPABASE_ANON_JWT: string = (() => {
   const v = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
   if (!v) {
-    throw new Error('VITE_SUPABASE_ANON_KEY is not set — sign-in cannot start without it.');
+    throw new Error('VITE_SUPABASE_ANON_KEY is not set: sign-in cannot start without it.');
   }
   return v;
 })();
@@ -114,8 +114,8 @@ function friendlyError(msg: string): string {
   if (m.includes('invalid login credentials'))  return 'Wrong email or password. Try again.';
   if (m.includes('email not confirmed'))         return 'Check your email and click the confirmation link first, then sign in.';
   if (m.includes('user already registered'))     return 'An account with that email already exists. Sign in instead.';
-  if (m.includes('for security purposes'))       return 'Too many attempts — wait a minute and try again.';
-  if (m.includes('rate limit'))                  return 'Too many attempts — wait a minute and try again.';
+  if (m.includes('for security purposes'))       return 'Too many attempts. Wait a minute and try again.';
+  if (m.includes('rate limit'))                  return 'Too many attempts. Wait a minute and try again.';
   if (m.includes('signup disabled'))             return 'New registrations are currently closed.';
   if (m.includes('user not found'))              return 'No account found with that email. Create one first.';
   if (m.includes('password should be'))          return 'Password must be at least 6 characters.';
@@ -296,7 +296,7 @@ export function AuthGate({ onAuthenticated }: Props) {
     });
     setBusy(false);
     if (err || !data.session) {
-      setError(friendlyError(err?.message ?? 'Sign in failed — check your credentials.'));
+      setError(friendlyError(err?.message ?? 'Sign in failed. Check your credentials.'));
       triggerShake();
       return;
     }
@@ -350,7 +350,7 @@ export function AuthGate({ onAuthenticated }: Props) {
     });
     setBusy(false);
     if (err) { setError(friendlyError(err.message)); triggerShake(); return; }
-    setNotice('Reset link sent — check your inbox. Click the link, then set your new password here.');
+    setNotice('Reset link sent. Check your inbox. Click the link, then set your new password here.');
     setMode('signin');
   }
 
@@ -474,7 +474,7 @@ export function AuthGate({ onAuthenticated }: Props) {
                     onFocus={e => e.currentTarget.style.borderColor = '#C25B38'} onBlur={e => e.currentTarget.style.borderColor = 'rgba(212,167,113,0.4)'} />
                 </div>
                 <div style={{ marginBottom: 14 }}>
-                  <label htmlFor="cr8w-username" style={labelStyle}>Username <span style={{ fontWeight: 400, opacity: 0.65, textTransform: 'none', letterSpacing: 0 }}>(optional — lets you sign in without email)</span></label>
+                  <label htmlFor="cr8w-username" style={labelStyle}>Username <span style={{ fontWeight: 400, opacity: 0.65, textTransform: 'none', letterSpacing: 0 }}>(optional, lets you sign in without email)</span></label>
                   <input id="cr8w-username" name="username" value={username} onChange={e => { setUsername(e.target.value); setError(''); }} placeholder="e.g. sunnyray" autoComplete="username" style={inputStyle}
                     onFocus={e => e.currentTarget.style.borderColor = '#C25B38'} onBlur={e => e.currentTarget.style.borderColor = 'rgba(212,167,113,0.4)'} />
                 </div>

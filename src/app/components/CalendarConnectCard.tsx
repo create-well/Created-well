@@ -364,7 +364,7 @@ export function CalendarConnectCard({ profileKey = 'monny' }: CalendarConnectCar
         <div>
           <div style={{ ...DISPLAY, fontSize: '1.1rem' }}>Connect the well</div>
           <div style={{ ...BODY_SM, marginTop: 2 }}>
-            No calendar connected yet — drop it in
+            No calendar connected yet. Drop it in
           </div>
         </div>
       </div>
@@ -378,7 +378,7 @@ export function CalendarConnectCard({ profileKey = 'monny' }: CalendarConnectCar
         }}
       >
         <div style={{ ...BODY_SM }}>
-          Pulls your events into the well. Read-only — we never write back to your calendar.
+          Pulls your events into the well. Read-only: we never write back to your calendar.
         </div>
       </div>
 

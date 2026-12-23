@@ -44,7 +44,7 @@ export function ReleaseStatusStrip() {
         </div>
       ) : (
         <div style={{ fontFamily: 'var(--font-body)', fontSize: '0.8rem', color: 'var(--text-muted)', fontStyle: 'italic', marginTop: 5 }}>
-          The current release is empty — nothing is public right now.
+          The current release is empty. Nothing is public right now.
         </div>
       )}
       <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.66rem', color: 'var(--text-muted)', marginTop: 5 }}>

@@ -22,5 +22,5 @@ test('the open-mode banner makes no audience claim', () => {
 });
 
 test('the banner states the behavior in the dial\u2019s own words', () => {
-  assert.ok(hub.includes('🔥 open mode — your name shows on what you post'));
+  assert.ok(hub.includes('🔥 open mode, your name shows on what you post'));
 });

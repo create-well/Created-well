@@ -51,15 +51,15 @@ const ROUTE_ARCHITECTURE = [
   { path: '/',          label: 'Today',      emoji: '💧',
     sources: 'MOVES (tasks) · PEOPLE (stations) · FLOWS (gatherings) · KV store (brain dumps · well notes · announcements · check-ins)' },
   { path: '/gatherings', label: 'Gatherings', emoji: '🎨',
-    sources: 'FLOWS hub — all Types · workshops' },
+    sources: 'FLOWS hub: all Types · workshops' },
   { path: '/making',    label: 'Making',     emoji: '🎙️',
     sources: 'CONTENT hub (production board · queues) + FLOWS (podyap sessions)' },
   { path: '/people',    label: 'People',     emoji: '🫧',
     sources: 'PEOPLE hub (people · stations · consent census) + KV store (check-ins)' },
   { path: '/money',     label: 'Money',      emoji: '💰',
-    sources: 'Create Well — Budget & P&L Bookkeeping workbook (Transactions) — cr8w_money KV feed; dashboard read only; quick log retired (POST /money returns 410, log money in the workbook)' },
+    sources: 'Create Well: Budget & P&L Bookkeeping workbook (Transactions), cr8w_money KV feed; dashboard read only; quick log retired (POST /money returns 410, log money in the workbook)' },
   { path: '/decisions', label: 'Decisions',  emoji: '⚡',
-    sources: 'cr8w_decisions KV resource — dashboard read/write (no Notion counterpart, by design)' },
+    sources: 'cr8w_decisions KV resource: dashboard read/write (no Notion counterpart, by design)' },
   { path: '/system',    label: 'System',     emoji: '🔧',
     sources: 'sync health · data inventory · build info' },
 ];
@@ -468,7 +468,7 @@ export function SystemPage() {
               color: 'var(--text-secondary, #443855)', fontWeight: 600,
               textAlign: 'right',
             }}>
-              {onCustomDomain ? "Live — you're viewing via the custom domain" : `Direct link — the team domain is ${CUSTOM_DOMAIN}`}
+              {onCustomDomain ? "Live: you're viewing via the custom domain" : `Direct link: the team domain is ${CUSTOM_DOMAIN}`}
             </span>
           </div>
         </div>

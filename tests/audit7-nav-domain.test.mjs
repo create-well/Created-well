@@ -32,7 +32,7 @@ test('the domain state renders as a System surface row keyed on the real hostnam
   assert.match(system, /Custom domain/);
   assert.match(system, /const CUSTOM_DOMAIN = 'dash\.cr8w\.com'/);
   assert.match(system, /window\.location\.hostname === CUSTOM_DOMAIN/);
-  assert.match(system, /Direct link — the team domain is/);
+  assert.match(system, /Direct link: the team domain is/);
   assert.doesNotMatch(system, /Setting up — you're viewing via the direct link/);
 });
 

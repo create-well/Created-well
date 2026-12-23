@@ -18,8 +18,8 @@ export interface CalendarWriteEvent {
   creator: string;
 }
 
-export const GCAL_SYNC_EXPIRED_MESSAGE = 'Google session expired — reconnect to sync.';
-export const GCAL_SYNC_FAILED_MESSAGE = 'Calendar sync failed — try again.';
+export const GCAL_SYNC_EXPIRED_MESSAGE = 'Google session expired. Reconnect to sync.';
+export const GCAL_SYNC_FAILED_MESSAGE = 'Calendar sync failed. Try again.';
 
 /** Primary-calendar events URL: start of day 7 days ago through end
  * of day 60 days ahead, instances expanded, start-time order. */

@@ -136,7 +136,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
         <div style={{ display: 'grid', gap: 8 }}>
           <div style={{ background: 'rgba(196,164,132,0.08)', border: '1px solid rgba(196,164,132,0.15)', borderRadius: 10, padding: '10px 14px' }}>
             <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: '#C4A484', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: 4 }}>
-              {'\u2600\uFE0F'} Sunshine & {'\uD83C\uDF0A'} Monny — ManiGen + Generator
+              {'\u2600\uFE0F'} Sunshine & {'\uD83C\uDF0A'} Monny · ManiGen + Generator
             </div>
             <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               <strong>Execution, building, iterating.</strong> These two generate the life force energy. Route hands-on tasks, production work, content creation, vendor follow-ups, and build sprints their way. They thrive when they're <em>doing</em>.
@@ -144,7 +144,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
           </div>
           <div style={{ background: 'rgba(168,152,136,0.08)', border: '1px solid rgba(168,152,136,0.15)', borderRadius: 10, padding: '10px 14px' }}>
             <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: '#A89888', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: 4 }}>
-              {'\u2728'} Bingle — Projector
+              {'\u2728'} Bingle · Projector
             </div>
             <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               <strong>Strategic direction, client-facing guidance, team alignment.</strong> Bingle sees the big picture and guides where energy goes. Route high-level decisions, client strategy, and team coordination here.
@@ -154,7 +154,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
         <div style={{ background: 'rgba(255,159,10,0.08)', border: '1px solid rgba(255,159,10,0.18)', borderRadius: 8, padding: '8px 12px', display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ fontSize: '0.9rem' }}>{'\u26A0\uFE0F'}</span>
           <span style={{ fontFamily: 'var(--font-label)', fontSize: '0.72rem', color: '#FF9F0A', fontWeight: 600, lineHeight: 1.5 }}>
-            Projector Protocol: Bingle must be <em>invited</em> before leading. Don't assign Bingle to direct a workstream uninvited — ask first, then watch the magic.
+            Projector Protocol: Bingle must be <em>invited</em> before leading. Don't assign Bingle to direct a workstream uninvited: ask first, then watch the magic.
           </span>
         </div>
       </div>
@@ -178,7 +178,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
             <div key={p.name} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', padding: '8px 12px', background: `${p.color}0A`, borderRadius: 8, borderLeft: `3px solid ${p.color}` }}>
               <span style={{ fontSize: '0.85rem', flexShrink: 0, marginTop: 2 }}>{p.emoji}</span>
               <div>
-                <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: p.color, marginBottom: 2 }}>{p.name} — {p.rule}</div>
+                <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: p.color, marginBottom: 2 }}>{p.name} · {p.rule}</div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.55 }}>{p.detail}</div>
               </div>
             </div>
@@ -208,7 +208,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
             <div key={p.name} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', padding: '8px 12px', background: `${p.color}0A`, borderRadius: 8, borderLeft: `3px solid ${p.color}` }}>
               <span style={{ fontSize: '0.85rem', flexShrink: 0, marginTop: 2 }}>{p.emoji}</span>
               <div>
-                <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: p.color, marginBottom: 2 }}>{p.name} — {p.style}</div>
+                <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: p.color, marginBottom: 2 }}>{p.name} · {p.style}</div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.55 }}>{p.detail}</div>
               </div>
             </div>
@@ -232,7 +232,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
         <div style={{ display: 'grid', gap: 8 }}>
           <div style={{ background: 'rgba(196,164,132,0.08)', border: '1px solid rgba(196,164,132,0.15)', borderRadius: 10, padding: '10px 14px' }}>
             <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: '#C4A484', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: 4 }}>
-              {'\u2600\uFE0F'} + {'\uD83C\uDF0A'} Sunshine & Monny — 5/1 Heretic-Investigators
+              {'\u2600\uFE0F'} + {'\uD83C\uDF0A'} Sunshine & Monny · 5/1 Heretic-Investigators
             </div>
             <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               <strong>Strength:</strong> Deep research and practical problem-solving. They dig into details, test assumptions, and build real solutions from the ground up. Together they're an unstoppable execution engine.
@@ -243,20 +243,20 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
           </div>
           <div style={{ background: 'rgba(168,152,136,0.08)', border: '1px solid rgba(168,152,136,0.15)', borderRadius: 10, padding: '10px 14px' }}>
             <div style={{ fontFamily: 'var(--font-label)', fontSize: '0.68rem', fontWeight: 700, color: '#A89888', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: 4 }}>
-              {'\u2728'} Bingle — 2/4 Hermit-Opportunist
+              {'\u2728'} Bingle · 2/4 Hermit-Opportunist
             </div>
             <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               <strong>Strength:</strong> Natural talent and network activation. Bingle operates on instinct and draws the right people in at the right time. Connections happen effortlessly.
             </div>
             <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.6, marginTop: 4, fontStyle: 'italic' }}>
-              Watch for: Needs alone time to recharge. Don't over-schedule Bingle's social bandwidth — the hermit needs the cave.
+              Watch for: Needs alone time to recharge. Don't over-schedule Bingle's social bandwidth: the hermit needs the cave.
             </div>
           </div>
         </div>
         <div style={{ background: 'rgba(255,214,10,0.08)', border: '1px solid rgba(255,214,10,0.18)', borderRadius: 8, padding: '8px 12px', display: 'flex', alignItems: 'flex-start', gap: 8 }}>
           <span style={{ fontSize: '0.9rem', marginTop: 2 }}>{'\uD83D\uDCA1'}</span>
           <span style={{ fontFamily: 'var(--font-label)', fontSize: '0.72rem', color: '#FFD60A', fontWeight: 600, lineHeight: 1.5 }}>
-            Collective Blind Spot: All three may avoid confrontation. Build in structured feedback rituals — monthly "real talk" check-ins where honesty is the norm, not the exception.
+            Collective Blind Spot: All three may avoid confrontation. Build in structured feedback rituals: monthly "real talk" check-ins where honesty is the norm, not the exception.
           </span>
         </div>
       </div>
@@ -289,7 +289,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
         <div style={{ background: 'rgba(var(--cr8w-primary-rgb, 123,168,157),0.08)', border: '1px solid rgba(var(--cr8w-primary-rgb, 123,168,157),0.18)', borderRadius: 8, padding: '8px 12px', display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ fontSize: '0.9rem' }}>{'\uD83D\uDEA9'}</span>
           <span style={{ fontFamily: 'var(--font-label)', fontSize: '0.72rem', color: 'var(--cr8w-primary, #7BA89D)', fontWeight: 600, lineHeight: 1.5 }}>
-            If any answer is "no" — flag it immediately at the next sync. Don't push through misalignment. Recalibrate before continuing.
+            If any answer is "no", flag it immediately at the next sync. Don't push through misalignment. Recalibrate before continuing.
           </span>
         </div>
       </div>
@@ -307,7 +307,7 @@ const SYNERGY_SECTIONS_DATA: { id: string; icon: string; title: string; content:
         <div style={{ display: 'grid', gap: 6 }}>
           {[
             { icon: '\uD83C\uDFB5', label: 'Projects completed on rhythm', detail: 'Not rushed, not dragged. Delivered at the pace that honored all three decision timelines.', color: '#30D158' },
-            { icon: '\uD83D\uDC8C', label: 'Invitations extended to Bingle', detail: 'Before major decisions or direction changes — was Bingle asked first?', color: '#A89888' },
+            { icon: '\uD83D\uDC8C', label: 'Invitations extended to Bingle', detail: 'Before major decisions or direction changes, was Bingle asked first?', color: '#A89888' },
             { icon: '\uD83C\uDF0A', label: 'Emotional wave windows honored', detail: 'Did Sunshine get the full 72 hours before committing to big calls?', color: '#C4A484' },
             { icon: '\uD83E\uDDE0', label: 'Sacral responses logged', detail: 'Is Monny checking gut responses before saying yes? Are we tracking when sacral says no?', color: '#8BA5B5' },
           ].map((m, i) => (
@@ -444,7 +444,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
     return out;
   });
   const PROFILE_META: Record<string, { hdType: string; zone: string; craft: string }> = {
-    sunshine: { hdType: 'ManiGen 5/1', zone: 'internal expression — the atmosphere architect', craft: 'space, atmosphere, playlists' },
+    sunshine: { hdType: 'ManiGen 5/1', zone: 'internal expression, the atmosphere architect', craft: 'space, atmosphere, playlists' },
     monny: { hdType: 'Generator 5/1', zone: 'systems, narrative, somatic', craft: 'systems, narrative, somatic' },
     bingle: { hdType: 'Projector 2/4', zone: 'lens, identity, visual story', craft: 'lens, identity, visual story' },
     pia: { hdType: 'Generator 1/3', zone: 'mirror, community health, space-reading', craft: 'feedback, reflection, community pulse' },
@@ -558,7 +558,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
         localStorage.removeItem('gcal_token_fresh');
         setGcalConnected(false);
         setGcalCalendarName('');
-        setGcalError('Session expired — reconnect Google Calendar');
+        setGcalError('Session expired. Reconnect Google Calendar');
         return;
       }
       if (!res.ok) {
@@ -1119,7 +1119,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
                   fontFamily: 'var(--font-label)', fontSize: '0.78rem',
                   color: 'var(--text-muted)', fontStyle: 'italic', textAlign: 'center',
                 }}>
-                  no upcoming workshops yet — <span
+                  no upcoming workshops yet: <span
                     style={{ color: 'var(--cr8w-primary-text, #466F64)', cursor: 'pointer', fontWeight: 600, fontStyle: 'normal' }}
                     onClick={() => onNavigate('workshops')}
                   >add one in workshops</span>
@@ -1236,7 +1236,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
                                 setWellshopRsvp(prev => ({ ...prev, [cat.key]: next }));
                                 try { localStorage.setItem(`wellshop_rsvp_${cat.key}`, JSON.stringify(next)); } catch {}
                               }}
-                              title={`${p.key} — ${attending ? 'attending' : 'not attending'}`}
+                              title={`${p.key} · ${attending ? 'attending' : 'not attending'}`}
                               style={{
                                 width: 26, height: 26, borderRadius: '50%', cursor: 'pointer',
                                 border: attending ? `2px solid ${p.color}` : '2px solid #ccc',
@@ -2005,7 +2005,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
                         fontFamily: "var(--font-display)", fontSize: '14px', fontWeight: 600,
                         color: 'var(--cr8w-text, #2D2438)', marginBottom: 4, lineHeight: 1.3,
                       }}>
-                        {p.name} <span style={{ color: p.color, fontWeight: 500 }}>— {meta?.hdType}</span>
+                        {p.name} <span style={{ color: p.color, fontWeight: 500 }}>· {meta?.hdType}</span>
                       </div>
 
                       {/* Zone description */}
@@ -2104,7 +2104,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
               letterSpacing: '0.02em',
               animation: 'cw-fadeInUp 0.3s ease',
             }}>
-              🫧 quiet mode — your dump will post anonymously
+              🫧 quiet mode, your dump will post anonymously
             </div>
           )}
           {visibilityDial === 2 && (
@@ -2121,7 +2121,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
               letterSpacing: '0.02em',
               animation: 'cw-fadeInUp 0.3s ease',
             }}>
-              🔥 open mode — your name shows on what you post
+              🔥 open mode, your name shows on what you post
             </div>
           )}
           <div className="hub-dump-input-row">
@@ -2225,7 +2225,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
               <div style={{ display: 'flex', gap: 6 }}>
                 <button
                   onClick={() => resetDumpTimer(bubblingUpItem.id)}
-                  title="Still alive — reset timer"
+                  title="Still alive: reset timer"
                   style={{
                     display: 'flex', alignItems: 'center', gap: 4,
                     padding: '4px 10px', borderRadius: 12, fontSize: '0.64rem',
@@ -2247,7 +2247,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
                 >{'\u26FA'} send to playground</button>
                 <button
                   onClick={() => archiveDump(bubblingUpItem.id)}
-                  title="Let it rest — archive"
+                  title="Let it rest: archive"
                   style={{
                     display: 'flex', alignItems: 'center', gap: 4,
                     padding: '4px 10px', borderRadius: 12, fontSize: '0.64rem',
@@ -2264,9 +2264,9 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
             <div className="hub-empty-dump">No dumps from {dumpFilter} yet</div>
           ) : brainDumps.length === 0 ? (
             kvSliceError(sourceErrors, 'kv:cr8w_braindumps') ? (
-              <div className="hub-empty-dump">Brain dumps could not be read — the store failed on its last read. This is not an empty list.</div>
+              <div className="hub-empty-dump">Brain dumps could not be read. The store failed on its last read. This is not an empty list.</div>
             ) : (
-              <div className="hub-empty-dump">No brain dumps yet — be the first to drop a thought 🧠</div>
+              <div className="hub-empty-dump">No brain dumps yet, be the first to drop a thought 🧠</div>
             )
           ) : (
             <div className="hub-dump-list">
@@ -2337,7 +2337,7 @@ export function HubView({ onNavigate, onNavigateStations, onOpenGeyserGathering,
           door 3); HomePanels' hash-scroll effect brings it into view. */}
       <div id="well">
         {kvSliceError(sourceErrors, 'kv:cr8w_well_notes') && (
-          <div className="hub-empty-dump">Well notes could not be read — the store failed on its last read. This is not an empty list.</div>
+          <div className="hub-empty-dump">Well notes could not be read. The store failed on its last read. This is not an empty list.</div>
         )}
         <NotesFromTheWell wellNotes={wellNotes} onAddNote={onAddWellNote} onLandNote={onLandWellNote} onDeleteNote={onDeleteWellNote} />
       </div>
